@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Tienda Rosa</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #fff;
+  color: #555;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #fff;
+}
+
+header h1 {
+  color: #E75480;
+  font-family: 'Georgia', serif;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #E75480;
+  font-weight: bold;
+}
+
+.hero {
+  background: url("https://via.placeholder.com/1200x500") center/cover;
+  text-align: center;
+  padding: 120px 20px;
+  color: white;
+}
+
+.hero h2 {
+  font-size: 40px;
+}
+
+.section {
+  padding: 60px 40px;
+}
+
+.section h2 {
+  text-align: center;
+  color: #E75480;
+  margin-bottom: 30px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #FDE6EE;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card button {
+  margin-top: 10px;
+  background: #E75480;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+footer {
+  background: #F6C1D1;
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div>
+    <img src="https://via.placeholder.com/50" alt="Logo">
+  </div>
+  <h1>Nombre de tu Marca</h1>
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Novedades</a>
+    <a href="#">Bisutería</a>
+    <a href="#">Carteras</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>✨ Lo nuevo ✨</h2>
+  <p>Elegancia que enamora</p>
+</section>
+
+<section class="section">
+  <h2>Novedades</h2>
+  <div class="products">
+    <div class="card">
+      <img src="https://via.placeholder.com/200">
+      <p>Aretes elegantes</p>
+      <button>Comprar</button>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/200">
+      <p>Cartera rosa</p>
+      <button>Comprar</button>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Bisutería</h2>
+  <div class="products">
+    <div class="card">
+      <img src="https://via.placeholder.com/200">
+      <p>Collar delicado</p>
+      <button>Comprar</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>💗 Síguenos en redes | WhatsApp 💗</p>
+</footer>
+
+</body>
+</html>
